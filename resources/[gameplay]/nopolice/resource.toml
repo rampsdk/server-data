@@ -1,0 +1,4 @@
+description = "no wanted level and no police for the players: stop it to have them back"
+version = "1.0"
+
+client_scripts = ["client.lua"]

@@ -1,0 +1,5 @@
+description = "the hello example written in C#, on the server and, sandboxed, on the players' machines; built into bin/"
+version = "1.0"
+
+server_scripts = ["bin/HelloCs.net.dll"]
+client_scripts = ["bin/HelloCsClient.net.dll"]
