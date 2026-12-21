@@ -1,0 +1,6 @@
+description = "runs Lua or JavaScript given at the console or by a player allowed to, on the server or on a client: for development servers"
+version = "1.0"
+
+server_scripts = ["runcode_sv.lua"]
+client_scripts = ["runcode_cl.lua"]
+shared_scripts = ["runcode_shared.lua", "runcode.js"]
