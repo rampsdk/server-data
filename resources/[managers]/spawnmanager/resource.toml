@@ -1,0 +1,4 @@
+description = "spawns the player in one way for every resource: spawn points, fades, auto spawn after a death"
+version = "1.0"
+
+client_scripts = ["spawnmanager.lua"]

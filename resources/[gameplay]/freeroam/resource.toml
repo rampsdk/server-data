@@ -1,0 +1,5 @@
+description = "players appear in Leonida and come back there after a death: change the spawn point to move them"
+version = "1.0"
+
+dependencies = ["spawnmanager"]
+client_scripts = ["client.lua"]
